@@ -1,3 +1,5 @@
 fastapi 
 Uvicorn
 Pydantic
+jwt
+jose

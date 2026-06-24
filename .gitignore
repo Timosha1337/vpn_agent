@@ -4,10 +4,11 @@ __pycache__/
 
 # Logs
 *.log
-
+env
 # Virtual env
 venv/
 .env/
+.env
 
 # OS
 .DS_Store
